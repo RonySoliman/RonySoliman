@@ -39,7 +39,7 @@ My major is in AI, projects related to machine learning, deep learning, recommen
 </p>
 
 ---
-
+<!--
 ## 🧠 About Me
 
 - 🔭 Currently building **Recommendation Engines** using Python, Flask, Hadoop & SQL
@@ -49,6 +49,7 @@ My major is in AI, projects related to machine learning, deep learning, recommen
 - 💞️ Open to collaboration on ML, deep learning, recommendation systems, and neural network projects
 
 ---
+-->
 
 ## 🛠️ Tech Stack
 
@@ -62,6 +63,7 @@ My major is in AI, projects related to machine learning, deep learning, recommen
     <td align="center"><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="45" height="45" alt="HTML5"/><br/>HTML5</a></td>
     <td align="center"><a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="45" height="45" alt="CSS3"/><br/>CSS3</a></td>
     <td align="center"><a href="https://golang.org" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" width="45" height="45" alt="Go"/><br/>Go</a></td>
+          <td align="center"><a href="https://www.java.com" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="45" height="45" alt="Java"/><br/>Java</a></td>
   </tr>
 </table>
 
