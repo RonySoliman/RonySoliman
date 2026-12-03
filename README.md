@@ -134,7 +134,8 @@ My major is in AI, projects related to machine learning, deep learning, recommen
 <table>
   <tr>
     <td align="center"><a href="https://www.linkedin.com/in/RonySoliman" target="_blank"><img src="https://img.icons8.com/ios-filled/50/0A66C2/linkedin-circled--v1.png" width="36" height="36" alt="LinkedIn"/><br/>LinkedIn</a></td>
-    <td align="center"><a href="https://www.youtube.com/@RonyMLE" target="_blank"><img src="https://img.icons8.com/ios-filled/50/FF0000/youtube-play.png" width="36" height="36" alt="YouTube"/><br/>YouTube</a></td>
+    <td align="center"><a href="https://www.youtube.com/@RonyMLE" target="_blank"><img src="https://img.icons8.com/ios-filled/50/FF0000/youtube-play.png" width="36" height="36" alt="YouTube"/><br/>YouTube EN</a></td>
+    <td align="center"><a href="https://www.youtube.com/@Rony_de" target="_blank"><img src="https://img.icons8.com/ios-filled/50/FF0000/youtube-play.png" width="36" height="36" alt="YouTube"/><br/>YouTube DE</a></td>
   </tr>
 </table>
 
